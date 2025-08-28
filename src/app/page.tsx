@@ -129,7 +129,7 @@ export default function Home() {
                 1
               </div>
               <h3 className="text-xl font-bold mb-2">Designar Delegado</h3>
-              <p className="text-gray-600">Nombrar y formar a un delegado de protección certificado</p>
+              <p className="text-gray-600">Nombras y nosotros formamos a un delegado de protección certificado</p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center text-2xl font-bold text-orange-600 mx-auto mb-4">
