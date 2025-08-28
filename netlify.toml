@@ -2,11 +2,26 @@
   remote_images = ["https://source.unsplash.com/.*", "https://images.unsplash.com/.*", "https://ext.same-assets.com/.*", "https://ugc.same-assets.com/.*"]
 
 [build]
-  command = "npm run build"
+  command = "bun run build"
   publish = ".next"
 
 [build.environment]
   NODE_VERSION = "18"
+  # Usar bun como package manager
+  NPM_USE_PRODUCTION = "false"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+# Configuraciones adicionales para Next.js
+[functions]
+  directory = ".netlify/functions"
+
+# Headers de seguridad
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
